@@ -1,5 +1,5 @@
 context:
-  version: "0.63.1"
+  version: "0.63.2"
 
 package:
   name: kern
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/getkern/kern/archive/v${{ version }}.tar.gz
-  sha256: e41c1f1d6fe8288b6f42b97dc80c52aefe0d900768c2a3a17138122b6bb5afc0
+  sha256: 94ba6ed04227342094747afa0a94f86a84989d8ae15bf4b0848107a3bb5912b5
 
 build:
   number: 0
